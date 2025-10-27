@@ -1,0 +1,7 @@
+| Feature        | Your Version                | Clean Version   | Performance Impact   |
+| -------------- | --------------------------- | --------------- | -------------------- |
+| Loop Type      | Indexed `for`               | Enhanced `for`  | Faster (no iterator) |
+| String Access  | `charAt()`                  | `toCharArray()` | Faster (no copy)     |
+| Initialization | Starts from 2nd row         | Checks all rows | Slightly faster      |
+| Assignment     | `(last * (last = current))` | Separate steps  | Slightly faster      |
+| Readability    | Low                         | High            | —                    |
